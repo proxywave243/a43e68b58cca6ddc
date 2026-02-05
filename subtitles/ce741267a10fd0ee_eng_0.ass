@@ -1,0 +1,459 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.02,0:00:13.23,Default,,0,0,0,,[exclaiming, grunting]
+Dialogue: 0,0:00:14.69,0:00:15.94,Default,,0,0,0,,Skadoosh.
+Dialogue: 0,0:00:17.52,0:00:19.44,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:00:20.28,0:00:22.82,Default,,0,0,0,,[parrot] Mind your heads!\NOh, and your arms.
+Dialogue: 0,0:00:23.40,0:00:24.78,Default,,0,0,0,,Legs and feet, too!
+Dialogue: 0,0:00:24.86,0:00:26.36,Default,,0,0,0,,[exclaiming, whimpering]
+Dialogue: 0,0:00:26.45,0:00:29.75,Default,,0,0,0,,Should we be following\Na mad scientist into a volcano?
+Dialogue: 0,0:00:29.83,0:00:31.37,Default,,0,0,0,,[exclaims]
+Dialogue: 0,0:00:32.12,0:00:32.95,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:00:33.71,0:00:35.67,Default,,0,0,0,,[Rukhmini] I think that's your answer.
+Dialogue: 0,0:00:35.75,0:00:38.13,Default,,0,0,0,,Hey, hey! This way!
+Dialogue: 0,0:00:45.84,0:00:47.68,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:00:47.76,0:00:51.10,Default,,0,0,0,,Okay, you can put me down now. I can walk.
+Dialogue: 0,0:00:51.18,0:00:54.39,Default,,0,0,0,,Are you sure?\NI mean, you just got hit by a cannonball.
+Dialogue: 0,0:00:54.48,0:00:56.44,Default,,0,0,0,,Yeah. How are you not dead?
+Dialogue: 0,0:00:56.52,0:00:58.19,Default,,0,0,0,,[scoffs] I do a lot of yoga.
+Dialogue: 0,0:00:58.27,0:01:02.15,Default,,0,0,0,,We don't know what we're running into,\Nso look sharp, and follow me.
+Dialogue: 0,0:01:03.07,0:01:03.95,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:01:04.03,0:01:06.03,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:01:08.62,0:01:11.21,Default,,0,0,0,,There you are.\NI was starting to get worried.
+Dialogue: 0,0:01:11.28,0:01:13.49,Default,,0,0,0,,-Everyone grab a Scorpion.\N-[clanking]
+Dialogue: 0,0:01:13.58,0:01:16.12,Default,,0,0,0,,Um, excuse me, but…
+Dialogue: 0,0:01:16.21,0:01:17.59,Default,,0,0,0,,I know, I know.
+Dialogue: 0,0:01:17.67,0:01:20.34,Default,,0,0,0,,"Why would she build a lab\Ninside a volcano?"
+Dialogue: 0,0:01:20.42,0:01:21.51,Default,,0,0,0,,-[rumbling]\N-[gasps]
+Dialogue: 0,0:01:23.46,0:01:25.67,Default,,0,0,0,,Well, it was pretty cool, until today.
+Dialogue: 0,0:01:26.63,0:01:27.55,Default,,0,0,0,,[parrot] Whoa.
+Dialogue: 0,0:01:27.63,0:01:31.09,Default,,0,0,0,,-[intriguing music plays]\N-That rabbit. How does she have that?
+Dialogue: 0,0:01:31.85,0:01:32.68,Default,,0,0,0,,What?
+Dialogue: 0,0:01:32.76,0:01:35.68,Default,,0,0,0,,[gasps] Are you Lulu?
+Dialogue: 0,0:01:35.77,0:01:37.56,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:01:38.27,0:01:39.44,Default,,0,0,0,,Name's Akna.
+Dialogue: 0,0:01:40.86,0:01:42.53,Default,,0,0,0,,[Akna] And I made that rabbit.
+Dialogue: 0,0:01:42.61,0:01:44.99,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:01:45.86,0:01:47.86,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:01:58.54,0:02:00.54,Default,,0,0,0,,-[wind whistles]\N-[ominous music plays]
+Dialogue: 0,0:02:05.21,0:02:10.22,Default,,0,0,0,,[grunts] Those bears got in our way\Nfor the last bloody time, they did!
+Dialogue: 0,0:02:10.30,0:02:12.14,Default,,0,0,0,,[sing-songy] Where are they?
+Dialogue: 0,0:02:12.22,0:02:14.68,Default,,0,0,0,,-[grunts, groans]\N-[Klaus grunts, coughs]
+Dialogue: 0,0:02:14.76,0:02:16.43,Default,,0,0,0,,Oi. Shut it, will ya?
+Dialogue: 0,0:02:16.52,0:02:18.36,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:02:18.43,0:02:21.18,Default,,0,0,0,,We've got to get out of here.\NWe'll suffocate.
+Dialogue: 0,0:02:21.27,0:02:22.90,Default,,0,0,0,,But they've got my whip.
+Dialogue: 0,0:02:23.57,0:02:26.03,Default,,0,0,0,,Veruca! You lost them.
+Dialogue: 0,0:02:26.11,0:02:27.70,Default,,0,0,0,,I what?
+Dialogue: 0,0:02:27.78,0:02:29.03,Default,,0,0,0,,-[grunts]\N-[whirring]
+Dialogue: 0,0:02:29.11,0:02:31.36,Default,,0,0,0,,Say that again.
+Dialogue: 0,0:02:31.45,0:02:34.04,Default,,0,0,0,,-[tense music plays]\N-[whimpering]
+Dialogue: 0,0:02:34.74,0:02:36.24,Default,,0,0,0,,[groans, yells]
+Dialogue: 0,0:02:37.83,0:02:39.96,Default,,0,0,0,,Oh, come on. Just having a little laugh!
+Dialogue: 0,0:02:40.04,0:02:41.96,Default,,0,0,0,,Fine. We'll search the area.
+Dialogue: 0,0:02:42.04,0:02:42.88,Default,,0,0,0,,[groans]
+Dialogue: 0,0:02:42.96,0:02:44.88,Default,,0,0,0,,Blighters couldn't have gotten far.
+Dialogue: 0,0:02:44.96,0:02:46.59,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:02:54.26,0:02:56.01,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:02:56.10,0:02:57.98,Default,,0,0,0,,[Akna] Hang on!
+Dialogue: 0,0:03:00.85,0:03:05.94,Default,,0,0,0,,[groans] How do you drive this,\Nthis thing? [grunts]
+Dialogue: 0,0:03:06.02,0:03:08.02,Default,,0,0,0,,[Po yells]
+Dialogue: 0,0:03:09.15,0:03:09.98,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:03:12.11,0:03:14.53,Default,,0,0,0,,What will you do\Nnow that your home blew up?
+Dialogue: 0,0:03:14.62,0:03:18.54,Default,,0,0,0,,Oh, uh, that's not my home.\N[scoffs] That was just my lab.
+Dialogue: 0,0:03:18.62,0:03:20.33,Default,,0,0,0,,[Akna] We're heading to my home now.
+Dialogue: 0,0:03:21.71,0:03:22.71,Default,,0,0,0,,[groans]
+Dialogue: 0,0:03:25.00,0:03:27.75,Default,,0,0,0,,-[Po yells]\N-[rhythmic music plays]
+Dialogue: 0,0:03:33.22,0:03:35.56,Default,,0,0,0,,Getting the hang, getting the hang.
+Dialogue: 0,0:03:35.64,0:03:37.68,Default,,0,0,0,,-[yelps]\N-[ominous music plays]
+Dialogue: 0,0:03:39.93,0:03:41.35,Default,,0,0,0,,[grunts, yelps]
+Dialogue: 0,0:03:41.94,0:03:44.28,Default,,0,0,0,,[yelps, groans]
+Dialogue: 0,0:03:44.94,0:03:46.82,Default,,0,0,0,,[B'ah] Hey, Team Dragon.
+Dialogue: 0,0:03:47.82,0:03:49.03,Default,,0,0,0,,B'ah?
+Dialogue: 0,0:03:49.11,0:03:50.24,Default,,0,0,0,,B'ah!
+Dialogue: 0,0:03:50.32,0:03:51.70,Default,,0,0,0,,How have you been?
+Dialogue: 0,0:03:53.11,0:03:54.45,Default,,0,0,0,,[spitting]
+Dialogue: 0,0:03:54.53,0:03:57.58,Default,,0,0,0,,[exhales] Dang it. Ran outta spit.
+Dialogue: 0,0:03:57.66,0:04:00.25,Default,,0,0,0,,[heavy footsteps approaching]
+Dialogue: 0,0:04:04.50,0:04:06.71,Default,,0,0,0,,Oh! Th-the stolen crops.
+Dialogue: 0,0:04:07.25,0:04:09.04,Default,,0,0,0,,You're giving away your loot?
+Dialogue: 0,0:04:09.13,0:04:10.63,Default,,0,0,0,,Does that mean this is your…
+Dialogue: 0,0:04:11.13,0:04:11.97,Default,,0,0,0,,home?
+Dialogue: 0,0:04:12.05,0:04:14.30,Default,,0,0,0,,-[soft music plays]\N-[birds caw]
+Dialogue: 0,0:04:16.68,0:04:19.22,Default,,0,0,0,,[Po] Wait. What happened here?
+Dialogue: 0,0:04:20.72,0:04:23.85,Default,,0,0,0,,Ah, so you steal from neighboring towns
+Dialogue: 0,0:04:23.94,0:04:26.32,Default,,0,0,0,,to make up for\Nyour hometown's failing crops.
+Dialogue: 0,0:04:27.11,0:04:30.82,Default,,0,0,0,,But we only take as much as\Nwe actually need to survive.
+Dialogue: 0,0:04:33.15,0:04:34.15,Default,,0,0,0,,[squeaks]
+Dialogue: 0,0:04:36.49,0:04:40.08,Default,,0,0,0,,Fifteen years ago, my brother\Ngave me this rabbit, in England,
+Dialogue: 0,0:04:40.16,0:04:42.25,Default,,0,0,0,,so how exactly could you have made it?
+Dialogue: 0,0:04:42.33,0:04:45.96,Default,,0,0,0,,Well, you get some stuffing,\Na little needle and thread-- Oh! [scoffs]
+Dialogue: 0,0:04:46.04,0:04:49.67,Default,,0,0,0,,That's not what you meant.\N[chuckles] Akna, get it together.
+Dialogue: 0,0:04:49.75,0:04:51.17,Default,,0,0,0,,You knew my brother?
+Dialogue: 0,0:04:51.25,0:04:53.38,Default,,0,0,0,,-[soft music plays]\N-[sighs]
+Dialogue: 0,0:04:55.68,0:04:58.22,Default,,0,0,0,,[Akna] Our farms weren't always like this.
+Dialogue: 0,0:04:58.30,0:05:02.14,Default,,0,0,0,,We had enough crops\Nto eat and share with everyone.
+Dialogue: 0,0:05:02.22,0:05:05.68,Default,,0,0,0,,Back then, I spent my days\Ndoing what I loved most:
+Dialogue: 0,0:05:05.77,0:05:07.06,Default,,0,0,0,,making toys.
+Dialogue: 0,0:05:07.15,0:05:09.61,Default,,0,0,0,,The local children\Nwould come up to me, and be like,
+Dialogue: 0,0:05:09.69,0:05:11.90,Default,,0,0,0,,"Akna, Akna, is that your new design?"
+Dialogue: 0,0:05:11.98,0:05:15.90,Default,,0,0,0,,Oh, it always made me happy\Nseeing the smiles on their faces.
+Dialogue: 0,0:05:15.99,0:05:17.24,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:05:17.32,0:05:20.41,Default,,0,0,0,,[Akna] But then, one day, the rain just…
+Dialogue: 0,0:05:20.91,0:05:21.91,Default,,0,0,0,,stopped.
+Dialogue: 0,0:05:22.87,0:05:23.75,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:05:23.83,0:05:25.54,Default,,0,0,0,,Our crops withered and died,
+Dialogue: 0,0:05:25.62,0:05:30.42,Default,,0,0,0,,and-and soon the heat and dry weather\Nbegan to take their toll on everyone.
+Dialogue: 0,0:05:30.50,0:05:33.67,Default,,0,0,0,,-[suspenseful music plays]\N-[groans]
+Dialogue: 0,0:05:33.76,0:05:35.39,Default,,0,0,0,,[Akna] Some thought we were cursed,
+Dialogue: 0,0:05:35.47,0:05:38.01,Default,,0,0,0,,because our neighbors in Tikal\Nhad more rain than ever.
+Dialogue: 0,0:05:38.09,0:05:39.55,Default,,0,0,0,,But I don't believe in curses.
+Dialogue: 0,0:05:39.64,0:05:42.60,Default,,0,0,0,,That stuff is junk, if you ask me.\N[chuckles]
+Dialogue: 0,0:05:42.68,0:05:45.27,Default,,0,0,0,,-[thunder crashes]\N-[Akna] And then, he arrived.
+Dialogue: 0,0:05:45.77,0:05:47.65,Default,,0,0,0,,A knight from far away.
+Dialogue: 0,0:05:47.73,0:05:50.40,Default,,0,0,0,,And he was all,\N"I'm a knight from far away,
+Dialogue: 0,0:05:50.48,0:05:54.36,Default,,0,0,0,,and I've heard stories of a person here\Nwho could ride lightning and stuff."
+Dialogue: 0,0:05:54.44,0:05:55.94,Default,,0,0,0,,"You seen anything like that?"
+Dialogue: 0,0:05:56.03,0:05:56.91,Default,,0,0,0,,I was all, like,
+Dialogue: 0,0:05:56.99,0:05:59.79,Default,,0,0,0,,[scoffs] "Sounds suspicious.\NI don't believe that junk."
+Dialogue: 0,0:05:59.86,0:06:00.99,Default,,0,0,0,,But then he was like,
+Dialogue: 0,0:06:01.07,0:06:04.99,Default,,0,0,0,,"I suspect their power comes from\Nan ancient weapon, long hidden."
+Dialogue: 0,0:06:05.08,0:06:06.83,Default,,0,0,0,,"Here, look at this."
+Dialogue: 0,0:06:06.91,0:06:10.37,Default,,0,0,0,,And he shows me all this research\Nand maps and schematics, and I was like,
+Dialogue: 0,0:06:10.46,0:06:13.76,Default,,0,0,0,,"Now that's some junk, sir,\Nthat I can believe."
+Dialogue: 0,0:06:13.84,0:06:16.18,Default,,0,0,0,,Then he said, "I need help," and I said,
+Dialogue: 0,0:06:16.76,0:06:18.05,Default,,0,0,0,,"So do we."
+Dialogue: 0,0:06:20.43,0:06:22.89,Default,,0,0,0,,So we went to Tikal\Nto ask their leader, Zuma,
+Dialogue: 0,0:06:22.97,0:06:26.43,Default,,0,0,0,,if she knew anything\Nabout this lightning weapon person.
+Dialogue: 0,0:06:27.18,0:06:29.02,Default,,0,0,0,,And that's where we saw them.
+Dialogue: 0,0:06:29.10,0:06:32.23,Default,,0,0,0,,-[dramatic music plays]\N-[thunder crashes]
+Dialogue: 0,0:06:32.31,0:06:33.19,Default,,0,0,0,,[Akna] Zuma…
+Dialogue: 0,0:06:34.15,0:06:36.32,Default,,0,0,0,,was the lightning weapon person.
+Dialogue: 0,0:06:38.15,0:06:41.32,Default,,0,0,0,,She was using the weapons\Nto steal our rain!
+Dialogue: 0,0:06:43.20,0:06:44.62,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:06:47.33,0:06:50.58,Default,,0,0,0,,[Akna] So I turned to Alfie\Nand I was like, "Oh, what do we do?"
+Dialogue: 0,0:06:50.67,0:06:55.05,Default,,0,0,0,,And he was all like, "We are going to\Ntake those wheels and save your town."
+Dialogue: 0,0:06:55.13,0:06:58.80,Default,,0,0,0,,But Zuma was like, "Oh, you think so?"
+Dialogue: 0,0:06:58.88,0:07:00.72,Default,,0,0,0,,And then she attacked us.
+Dialogue: 0,0:07:00.80,0:07:02.01,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:07:02.09,0:07:03.72,Default,,0,0,0,,[zapping, whirring]
+Dialogue: 0,0:07:03.80,0:07:04.63,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:07:08.27,0:07:10.94,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:12.35,0:07:14.10,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:07:14.19,0:07:15.44,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:15.52,0:07:17.02,Default,,0,0,0,,[panting]
+Dialogue: 0,0:07:17.11,0:07:18.49,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:07:20.15,0:07:21.48,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:07:21.99,0:07:23.66,Default,,0,0,0,,Oh! [exclaims]
+Dialogue: 0,0:07:25.03,0:07:26.70,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:07:26.78,0:07:28.49,Default,,0,0,0,,-Intruder!\N-Halt!
+Dialogue: 0,0:07:28.58,0:07:30.37,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:07:30.46,0:07:31.79,Default,,0,0,0,,[Akna] Then she was all like,
+Dialogue: 0,0:07:32.96,0:07:33.92,Default,,0,0,0,,"Attack."
+Dialogue: 0,0:07:34.00,0:07:36.96,Default,,0,0,0,,-I had to do something.\N-[dramatic music plays]
+Dialogue: 0,0:07:41.47,0:07:42.47,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:07:43.51,0:07:46.35,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:07:52.73,0:07:55.32,Default,,0,0,0,,[Akna] We got away.\NThank goodness, we got away.
+Dialogue: 0,0:07:55.40,0:07:58.28,Default,,0,0,0,,We also knew that Zuma\Nwas gonna come for the wheel eventually,
+Dialogue: 0,0:07:58.36,0:08:01.70,Default,,0,0,0,,so Alfie said,\N"Stand back, I'm gonna destroy it."
+Dialogue: 0,0:08:02.49,0:08:04.62,Default,,0,0,0,,But it was super strong, so I was like,
+Dialogue: 0,0:08:04.70,0:08:06.62,Default,,0,0,0,,"Oh, I got some ideas."
+Dialogue: 0,0:08:06.70,0:08:08.62,Default,,0,0,0,,[rhythmic music plays]
+Dialogue: 0,0:08:10.66,0:08:13.33,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:08:13.41,0:08:15.54,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:08:19.59,0:08:24.35,Default,,0,0,0,,[Akna] But nothing worked,\Nand we were like, "Oh no, nothing worked!"
+Dialogue: 0,0:08:24.43,0:08:28.68,Default,,0,0,0,,And then Alfie got called back to England,\Nbut he said, "Fear not!"
+Dialogue: 0,0:08:28.76,0:08:30.97,Default,,0,0,0,,"I shall return soon!"
+Dialogue: 0,0:08:31.06,0:08:33.27,Default,,0,0,0,,Or something like that.\NI-I don't do voices.
+Dialogue: 0,0:08:33.35,0:08:36.31,Default,,0,0,0,,And I said, "Oh, I am worried,\Nyou better be back."
+Dialogue: 0,0:08:36.40,0:08:37.65,Default,,0,0,0,,And then…
+Dialogue: 0,0:08:37.73,0:08:41.61,Default,,0,0,0,,I gave him a souvenir for\Nthat kid sister he always talked about.
+Dialogue: 0,0:08:42.11,0:08:44.03,Default,,0,0,0,,[soft music plays]
+Dialogue: 0,0:08:50.33,0:08:52.12,Default,,0,0,0,,[Akna] You look a lot like him.
+Dialogue: 0,0:08:54.41,0:08:55.54,Default,,0,0,0,,How is he?
+Dialogue: 0,0:08:55.62,0:08:56.62,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:08:57.67,0:08:59.00,Default,,0,0,0,,[somber music plays]
+Dialogue: 0,0:09:01.67,0:09:02.50,Default,,0,0,0,,What?
+Dialogue: 0,0:09:03.67,0:09:05.63,Default,,0,0,0,,He, he was killed.
+Dialogue: 0,0:09:06.22,0:09:07.85,Default,,0,0,0,,Oh. Oh, wow.
+Dialogue: 0,0:09:09.30,0:09:13.18,Default,,0,0,0,,Well… [chuckling]\NI guess that's why he never wrote.
+Dialogue: 0,0:09:13.27,0:09:14.10,Default,,0,0,0,,[groans]
+Dialogue: 0,0:09:14.18,0:09:17.35,Default,,0,0,0,,So, my brother was here?
+Dialogue: 0,0:09:17.44,0:09:20.19,Default,,0,0,0,,And he knew about the Tianshang Weapons.
+Dialogue: 0,0:09:20.82,0:09:23.07,Default,,0,0,0,,Mind blown.
+Dialogue: 0,0:09:23.15,0:09:26.99,Default,,0,0,0,,Akna, you saved us\Nfrom the very villains who killed Alfie.
+Dialogue: 0,0:09:27.07,0:09:27.90,Default,,0,0,0,,I…
+Dialogue: 0,0:09:28.41,0:09:29.33,Default,,0,0,0,,I did?
+Dialogue: 0,0:09:29.41,0:09:32.33,Default,,0,0,0,,My brother was trying to\Nsave us all from these weapons,
+Dialogue: 0,0:09:32.41,0:09:34.41,Default,,0,0,0,,and instead, those weasels killed him.
+Dialogue: 0,0:09:34.50,0:09:37.71,Default,,0,0,0,,But I can eliminate them\Nright now, once and for all.
+Dialogue: 0,0:09:37.79,0:09:40.50,Default,,0,0,0,,I just need something\Npowerful enough to match them.
+Dialogue: 0,0:09:40.59,0:09:41.59,Default,,0,0,0,,So, please,
+Dialogue: 0,0:09:41.67,0:09:43.55,Default,,0,0,0,,give me the Storm Wheel.
+Dialogue: 0,0:09:43.63,0:09:45.92,Default,,0,0,0,,[chuckles] I-I don't have it.
+Dialogue: 0,0:09:46.01,0:09:49.18,Default,,0,0,0,,-What?\N-[groans] Of course she doesn't.
+Dialogue: 0,0:09:49.26,0:09:52.10,Default,,0,0,0,,A-Alfie thought he knew\Nsomeone who could destroy it.
+Dialogue: 0,0:09:54.72,0:09:55.64,Default,,0,0,0,,In England.
+Dialogue: 0,0:09:55.73,0:09:57.48,Default,,0,0,0,,-Ah.\N-What?
+Dialogue: 0,0:09:57.56,0:09:59.48,Default,,0,0,0,,He took it to England?
+Dialogue: 0,0:09:59.56,0:10:01.81,Default,,0,0,0,,No, no, no.
+Dialogue: 0,0:10:01.90,0:10:04.03,Default,,0,0,0,,Ooh, I hate giving bad news.
+Dialogue: 0,0:10:04.11,0:10:07.78,Default,,0,0,0,,[groans] Klaus and Veruca\Nare here right now!
+Dialogue: 0,0:10:07.86,0:10:10.24,Default,,0,0,0,,If I just had\None of those Tianshang Weapons,
+Dialogue: 0,0:10:10.32,0:10:12.20,Default,,0,0,0,,I could just… [gasps]
+Dialogue: 0,0:10:13.41,0:10:15.45,Default,,0,0,0,,-[grunts] Absolutely not.\N-[yelps]
+Dialogue: 0,0:10:15.54,0:10:18.13,Default,,0,0,0,,If anyone's getting those weasels,\Nit's me.
+Dialogue: 0,0:10:18.21,0:10:19.55,Default,,0,0,0,,We can't fight them.
+Dialogue: 0,0:10:21.00,0:10:23.29,Default,,0,0,0,,But we can stop them\Nfrom getting what they want.
+Dialogue: 0,0:10:23.38,0:10:27.01,Default,,0,0,0,,We can destroy the weapons,\Njust like your brother wanted.
+Dialogue: 0,0:10:27.59,0:10:29.88,Default,,0,0,0,,We will finish his mission, I promise.
+Dialogue: 0,0:10:29.97,0:10:31.97,Default,,0,0,0,,Starting with that other Storm Wheel.
+Dialogue: 0,0:10:33.01,0:10:35.47,Default,,0,0,0,,Hate to be a wet blanket, okay,
+Dialogue: 0,0:10:35.56,0:10:37.65,Default,,0,0,0,,but if you want to take\Nthat wheel from Zuma,
+Dialogue: 0,0:10:37.73,0:10:40.73,Default,,0,0,0,,you'll have to pry it\Nfrom her cold, dead hands.
+Dialogue: 0,0:10:40.81,0:10:43.81,Default,,0,0,0,,Trust me. Been trying for years.
+Dialogue: 0,0:10:44.40,0:10:47.57,Default,,0,0,0,,-What about the Scorpions?\N-Oh, we'd need a lot more. Yeah.
+Dialogue: 0,0:10:47.65,0:10:50.32,Default,,0,0,0,,With more armor,\Nmore pilots, and more time.
+Dialogue: 0,0:10:50.40,0:10:52.57,Default,,0,0,0,,Plus, my lab's kinda melted now. What?
+Dialogue: 0,0:10:52.66,0:10:54.58,Default,,0,0,0,,-[Akna chuckles]\N-Mm-hmm…
+Dialogue: 0,0:10:54.66,0:10:58.71,Default,,0,0,0,,[gasps] I don't have more time,\Nbut I do have more scientists.
+Dialogue: 0,0:10:58.79,0:11:00.21,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:11:04.04,0:11:05.83,Default,,0,0,0,,Morning. Heyyo.
+Dialogue: 0,0:11:05.92,0:11:07.30,Default,,0,0,0,,-[slurping]\N-Hey!
+Dialogue: 0,0:11:07.38,0:11:09.92,Default,,0,0,0,,-[dramatic music plays]\N-[spits] Oh no!
+Dialogue: 0,0:11:10.01,0:11:11.39,Default,,0,0,0,,My calculations were off!
+Dialogue: 0,0:11:11.47,0:11:14.18,Default,,0,0,0,,The Scorpions are here! Attack! Attack!
+Dialogue: 0,0:11:16.81,0:11:18.27,Default,,0,0,0,,Fire!
+Dialogue: 0,0:11:20.23,0:11:21.40,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:22.06,0:11:22.98,Default,,0,0,0,,Pelpel!
+Dialogue: 0,0:11:23.98,0:11:25.07,Default,,0,0,0,,[Po] Pelpel!
+Dialogue: 0,0:11:26.98,0:11:28.32,Default,,0,0,0,,Pelpel! Pelpel!
+Dialogue: 0,0:11:28.98,0:11:30.65,Default,,0,0,0,,It's us, it's us!
+Dialogue: 0,0:11:30.74,0:11:33.24,Default,,0,0,0,,-P-- Wha-- Po?\N-Huh?
+Dialogue: 0,0:11:34.16,0:11:36.66,Default,,0,0,0,,-[yelps]\N-Whoa! Cool it with the arrows!
+Dialogue: 0,0:11:36.74,0:11:38.74,Default,,0,0,0,,-Uh…\N-[awkward chuckling]
+Dialogue: 0,0:11:38.83,0:11:40.62,Default,,0,0,0,,What are you doing on these machines?
+Dialogue: 0,0:11:40.70,0:11:42.95,Default,,0,0,0,,Did you find the scum who created them?
+Dialogue: 0,0:11:43.04,0:11:45.92,Default,,0,0,0,,Did you defeat\Nthe architect of our torment?
+Dialogue: 0,0:11:48.17,0:11:49.96,Default,,0,0,0,,[Po] Mm…
+Dialogue: 0,0:11:50.05,0:11:50.88,Default,,0,0,0,,Well…
+Dialogue: 0,0:11:50.97,0:11:52.56,Default,,0,0,0,,They did it! They did it!
+Dialogue: 0,0:11:52.63,0:11:55.76,Default,,0,0,0,,-We're free! We're free!\N-[cheering]
+Dialogue: 0,0:11:56.43,0:11:59.89,Default,,0,0,0,,Uh… We met the architect of your torment,
+Dialogue: 0,0:11:59.97,0:12:03.27,Default,,0,0,0,,and, uh, you know,\Nshe was actually pretty cool, right?
+Dialogue: 0,0:12:03.35,0:12:05.77,Default,,0,0,0,,-Woo-hoo-hoo!\N-Yes!
+Dialogue: 0,0:12:05.86,0:12:07.99,Default,,0,0,0,,-[male frog 1] W-Wha--\N-[male frog 2] Huh?
+Dialogue: 0,0:12:08.07,0:12:09.61,Default,,0,0,0,,[gasps] Water thieves!
+Dialogue: 0,0:12:09.69,0:12:11.40,Default,,0,0,0,,Tor-Tormenter!
+Dialogue: 0,0:12:11.49,0:12:13.12,Default,,0,0,0,,[chuckles awkwardly]
+Dialogue: 0,0:12:13.20,0:12:15.24,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:12:18.53,0:12:20.53,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:12:23.29,0:12:24.58,Default,,0,0,0,,[Klaus grunts]
+Dialogue: 0,0:12:26.13,0:12:27.76,Default,,0,0,0,,See anything yet?
+Dialogue: 0,0:12:29.63,0:12:30.67,Default,,0,0,0,,Oi!
+Dialogue: 0,0:12:30.75,0:12:31.75,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:32.84,0:12:35.30,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:36.47,0:12:40.14,Default,,0,0,0,,No! And for the record,\Nit would be much easier to look
+Dialogue: 0,0:12:40.22,0:12:41.81,Default,,0,0,0,,if we just walked!
+Dialogue: 0,0:12:41.89,0:12:44.73,Default,,0,0,0,,Not how the ship works, little brother!
+Dialogue: 0,0:12:44.81,0:12:47.56,Default,,0,0,0,,[chuckling] Also, it's funny.
+Dialogue: 0,0:12:48.15,0:12:50.11,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:50.19,0:12:53.40,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:12:54.32,0:12:55.15,Default,,0,0,0,,Wait!
+Dialogue: 0,0:12:55.24,0:12:56.78,Default,,0,0,0,,[intriguing music plays]
+Dialogue: 0,0:12:57.45,0:12:58.95,Default,,0,0,0,,-[Klaus] There!\N-[gasps]
+Dialogue: 0,0:12:59.78,0:13:00.62,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:13:01.29,0:13:03.83,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:13:03.91,0:13:06.29,Default,,0,0,0,,[yelping]
+Dialogue: 0,0:13:08.75,0:13:10.92,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:13:11.00,0:13:12.71,Default,,0,0,0,,-[laughs]\N-[Klaus] Please!
+Dialogue: 0,0:13:13.63,0:13:15.13,Default,,0,0,0,,Can I come up now?
+Dialogue: 0,0:13:15.67,0:13:17.42,Default,,0,0,0,,[Veruca] What? 'Course not!
+Dialogue: 0,0:13:17.51,0:13:20.14,Default,,0,0,0,,Need your eyes on the ground\Nto follow the trail!
+Dialogue: 0,0:13:20.93,0:13:23.14,Default,,0,0,0,,Also, it's funny. [chuckles]
+Dialogue: 0,0:13:23.72,0:13:24.72,Default,,0,0,0,,[groans]
+Dialogue: 0,0:13:26.10,0:13:28.56,Default,,0,0,0,,-[wails]\N-[crashing]
+Dialogue: 0,0:13:36.11,0:13:38.03,Default,,0,0,0,,Nope! Nope, it's just not possible.
+Dialogue: 0,0:13:38.11,0:13:40.28,Default,,0,0,0,,We've lived in fear\Nof those machines for years,
+Dialogue: 0,0:13:40.37,0:13:42.75,Default,,0,0,0,,and the Protector is\Nthe only one who's kept us safe.
+Dialogue: 0,0:13:42.83,0:13:45.92,Default,,0,0,0,,Now you want me to believe\Nthat the Mad Scientist is a toymaker,
+Dialogue: 0,0:13:46.00,0:13:47.42,Default,,0,0,0,,and the Protector is Zuma?
+Dialogue: 0,0:13:47.50,0:13:49.71,Default,,0,0,0,,Ludicrous! Ludicrous! [gasps]
+Dialogue: 0,0:13:53.55,0:13:55.47,Default,,0,0,0,,[soft music plays]
+Dialogue: 0,0:13:56.97,0:14:01.10,Default,,0,0,0,,Did you know we ran out of water years ago\Nwhile you've had more than enough?
+Dialogue: 0,0:14:04.85,0:14:06.64,Default,,0,0,0,,-No.\N-No.
+Dialogue: 0,0:14:06.73,0:14:09.15,Default,,0,0,0,,[male frogs] No. No way. Of course not.
+Dialogue: 0,0:14:10.73,0:14:14.78,Default,,0,0,0,,Maybe we heard rumors,\Nbut we never took anything from you.
+Dialogue: 0,0:14:14.86,0:14:17.99,Default,,0,0,0,,But you knew we needed help,\Nand you chose not to.
+Dialogue: 0,0:14:18.86,0:14:20.53,Default,,0,0,0,,Well, I, uh…
+Dialogue: 0,0:14:21.28,0:14:22.28,Default,,0,0,0,,[groans]
+Dialogue: 0,0:14:24.33,0:14:26.04,Default,,0,0,0,,What is that?
+Dialogue: 0,0:14:26.70,0:14:28.16,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:14:28.25,0:14:29.46,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:14:29.54,0:14:30.67,Default,,0,0,0,,The weasels.
+Dialogue: 0,0:14:30.75,0:14:32.59,Default,,0,0,0,,The ones who killed Alfie?
+Dialogue: 0,0:14:33.96,0:14:34.84,Default,,0,0,0,,Blade, wait.
+Dialogue: 0,0:14:34.92,0:14:37.55,Default,,0,0,0,,This is a bad idea.\NThey've got the weapons.
+Dialogue: 0,0:14:37.63,0:14:39.59,Default,,0,0,0,,I missed my chance once.
+Dialogue: 0,0:14:39.68,0:14:41.35,Default,,0,0,0,,We need to be smart about this.
+Dialogue: 0,0:14:41.93,0:14:43.60,Default,,0,0,0,,[Pelpel] You need to hide.
+Dialogue: 0,0:14:48.35,0:14:49.64,Default,,0,0,0,,[groans]
+Dialogue: 0,0:14:51.65,0:14:53.61,Default,,0,0,0,,[yelps, groans]
+Dialogue: 0,0:14:57.32,0:14:58.78,Default,,0,0,0,,Where's the pandy?
+Dialogue: 0,0:14:58.86,0:15:01.07,Default,,0,0,0,,That depends on\Nyour definition of "pandy."
+Dialogue: 0,0:15:01.16,0:15:02.58,Default,,0,0,0,,Don't play dumb.
+Dialogue: 0,0:15:02.66,0:15:04.91,Default,,0,0,0,,Tracks led us right here, they did.
+Dialogue: 0,0:15:05.87,0:15:10.04,Default,,0,0,0,,Uh, well, of course they did. We've been\Nterrorized by these things for months.
+Dialogue: 0,0:15:10.12,0:15:12.04,Default,,0,0,0,,We defeated two of them today.
+Dialogue: 0,0:15:14.13,0:15:15.67,Default,,0,0,0,,Bully for you.
+Dialogue: 0,0:15:15.75,0:15:17.50,Default,,0,0,0,,So where are the pilots?
+Dialogue: 0,0:15:17.59,0:15:20.76,Default,,0,0,0,,Pilots? Um, gone. They're gone. Ran away.
+Dialogue: 0,0:15:22.55,0:15:24.51,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:15:24.60,0:15:26.60,Default,,0,0,0,,[yelping]
+Dialogue: 0,0:15:27.51,0:15:29.80,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:30.52,0:15:32.86,Default,,0,0,0,,Let's try this again, Frogsy.
+Dialogue: 0,0:15:32.94,0:15:37.40,Default,,0,0,0,,And if we find out you're lying,\Noh, I'll just be so, so upset.
+Dialogue: 0,0:15:37.48,0:15:39.65,Default,,0,0,0,,[grunts] What's up here?
+Dialogue: 0,0:15:41.90,0:15:44.07,Default,,0,0,0,,-Why don't you think real hard.\N-[croaks]
+Dialogue: 0,0:15:44.16,0:15:47.71,Default,,0,0,0,,You're sure you didn't see\Nany bearsy-wearsies around?
+Dialogue: 0,0:15:47.79,0:15:51.21,Default,,0,0,0,,Uh, right. Bears.\NUh, let me think. [croaks]
+Dialogue: 0,0:15:53.12,0:15:54.04,Default,,0,0,0,,Um…
+Dialogue: 0,0:15:54.12,0:15:55.71,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:15:59.30,0:16:01.51,Default,,0,0,0,,-[footsteps overhead]\N-[Klaus] Nope, nothing.
+Dialogue: 0,0:16:01.59,0:16:03.68,Default,,0,0,0,,-I don't see any bears up here.\N-[shushing]
+Dialogue: 0,0:16:04.55,0:16:06.80,Default,,0,0,0,,Um…
+Dialogue: 0,0:16:06.89,0:16:09.18,Default,,0,0,0,,Uh, wh-what's he doing?
+Dialogue: 0,0:16:09.81,0:16:11.77,Default,,0,0,0,,I think he's stalling.
+Dialogue: 0,0:16:11.85,0:16:13.10,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:16:13.19,0:16:14.15,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:14.23,0:16:16.94,Default,,0,0,0,,This tiny toad\Nthinks he's running the show.
+Dialogue: 0,0:16:18.11,0:16:20.28,Default,,0,0,0,,If we keep poking around… [grunts]
+Dialogue: 0,0:16:21.15,0:16:23.44,Default,,0,0,0,,-I think we'll find something.\N-[yelps]
+Dialogue: 0,0:16:23.53,0:16:27.03,Default,,0,0,0,,Enough. This is my chance.\NI can avenge Alfie right now.
+Dialogue: 0,0:16:27.12,0:16:29.66,Default,,0,0,0,,Blade, the weapons\Nwill destroy Pelpel's farm.
+Dialogue: 0,0:16:29.74,0:16:31.37,Default,,0,0,0,,Innocent people will get hurt.
+Dialogue: 0,0:16:31.45,0:16:33.41,Default,,0,0,0,,Is that really worth you getting revenge?
+Dialogue: 0,0:16:34.25,0:16:35.71,Default,,0,0,0,,Of course it is.
+Dialogue: 0,0:16:35.79,0:16:37.79,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:16:39.00,0:16:40.75,Default,,0,0,0,,Listen, frog.
+Dialogue: 0,0:16:40.84,0:16:44.18,Default,,0,0,0,,You don't want to know\Nwhat my sister's like when she's angry.
+Dialogue: 0,0:16:44.26,0:16:46.89,Default,,0,0,0,,So, you best give them up now.
+Dialogue: 0,0:16:46.97,0:16:52.48,Default,,0,0,0,,Yeah. This is me mildly frustrated,\Nbut it's getting worse by the second!
+Dialogue: 0,0:16:52.56,0:16:53.56,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:16:54.60,0:16:57.10,Default,,0,0,0,,Last chance, Frogsy.
+Dialogue: 0,0:16:57.19,0:16:58.94,Default,,0,0,0,,[gasps, croaks]
+Dialogue: 0,0:16:59.02,0:17:00.94,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:17:07.36,0:17:08.99,Default,,0,0,0,,Uh… [yelps]
+Dialogue: 0,0:17:09.07,0:17:10.32,Default,,0,0,0,,[groans]
+Dialogue: 0,0:17:15.21,0:17:16.88,Default,,0,0,0,,He's going to give us up.
+Dialogue: 0,0:17:16.96,0:17:19.67,Default,,0,0,0,,Yeah. Spit it out now.
+Dialogue: 0,0:17:20.29,0:17:22.54,Default,,0,0,0,,Uh… Let me think.
+Dialogue: 0,0:17:22.63,0:17:24.76,Default,,0,0,0,,Now I'm angry.
+Dialogue: 0,0:17:24.84,0:17:26.05,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:17:26.13,0:17:29.22,Default,,0,0,0,,-Let's walk it off, shall we?\N-[yelps]
+Dialogue: 0,0:17:30.01,0:17:30.84,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:32.06,0:17:34.35,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:17:34.43,0:17:36.31,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:17:36.39,0:17:38.39,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:17:42.19,0:17:45.99,Default,,0,0,0,,Oh! P-Po! She's making him walk the plank!
+Dialogue: 0,0:17:46.07,0:17:49.45,Default,,0,0,0,,On a flying ship?\N[exclaims] Why are they so evil?
+Dialogue: 0,0:17:50.24,0:17:52.37,Default,,0,0,0,,[stirring music plays]
+Dialogue: 0,0:17:53.24,0:17:55.08,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:56.25,0:17:58.54,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:17:58.62,0:18:01.50,Default,,0,0,0,,-[thunder crashing]\N-[whimpering]
+Dialogue: 0,0:18:05.80,0:18:07.01,Default,,0,0,0,,What the devil?
+Dialogue: 0,0:18:07.67,0:18:09.96,Default,,0,0,0,,[Veruca] Who are you supposed to be?
+Dialogue: 0,0:18:10.05,0:18:11.59,Default,,0,0,0,,[scoffs] Hello?
+Dialogue: 0,0:18:11.68,0:18:14.14,Default,,0,0,0,,I'm the Protector. I'm here to protect.
+Dialogue: 0,0:18:14.22,0:18:16.68,Default,,0,0,0,,Ah, I knew you'd come!
+Dialogue: 0,0:18:20.27,0:18:22.40,Default,,0,0,0,,[laughs] Well, how about that!
+Dialogue: 0,0:18:22.48,0:18:24.36,Default,,0,0,0,,Looks like the wheels came to us!
+Dialogue: 0,0:18:24.94,0:18:26.32,Default,,0,0,0,,Lucky, lucky.
+Dialogue: 0,0:18:26.40,0:18:28.19,Default,,0,0,0,,Yeah, I'll have him back now.
+Dialogue: 0,0:18:28.90,0:18:30.65,Default,,0,0,0,,Come and take him, sis.
+Dialogue: 0,0:18:31.82,0:18:33.24,Default,,0,0,0,,-[grunting]\N-Oh, you're fun.
+Dialogue: 0,0:18:33.83,0:18:34.71,Default,,0,0,0,,Missed me.
+Dialogue: 0,0:18:34.79,0:18:36.13,Default,,0,0,0,,Missed me again.
+Dialogue: 0,0:18:36.66,0:18:39.12,Default,,0,0,0,,Wow. And this is me going slow.
+Dialogue: 0,0:18:40.21,0:18:42.46,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:42.54,0:18:45.08,Default,,0,0,0,,-[laughing]\N-Now we're talking. [laughs] Oops!
+Dialogue: 0,0:18:45.17,0:18:47.13,Default,,0,0,0,,-[grunts, gasps]\N-[laughs] Gotcha!
+Dialogue: 0,0:18:47.67,0:18:49.26,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:53.39,0:18:54.27,Default,,0,0,0,,-[whirring]\N-[yells]
+Dialogue: 0,0:18:58.73,0:18:59.86,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:59.94,0:19:01.61,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:19:01.69,0:19:02.69,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:19:02.77,0:19:05.86,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:19:06.44,0:19:09.03,Default,,0,0,0,,Dad, Akna, could you fly us up there?
+Dialogue: 0,0:19:09.11,0:19:10.65,Default,,0,0,0,,[spluttering] Uh, sorry.
+Dialogue: 0,0:19:10.74,0:19:15.45,Default,,0,0,0,,Birds have hollow bones, and there's\Nthis whole wingspan thing, I-I can't…
+Dialogue: 0,0:19:15.53,0:19:17.57,Default,,0,0,0,,And I have osteoporosis.
+Dialogue: 0,0:19:19.79,0:19:21.00,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:22.00,0:19:23.50,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:19:23.58,0:19:24.79,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:24.88,0:19:26.38,Default,,0,0,0,,Zuma?
+Dialogue: 0,0:19:26.46,0:19:28.67,Default,,0,0,0,,[chuckles] You went down quick.
+Dialogue: 0,0:19:28.76,0:19:29.72,Default,,0,0,0,,[exclaims]
+Dialogue: 0,0:19:29.80,0:19:32.76,Default,,0,0,0,,How dare? What the heck is that thing?
+Dialogue: 0,0:19:33.55,0:19:35.09,Default,,0,0,0,,Wouldn't you like to know?
+Dialogue: 0,0:19:35.18,0:19:37.56,Default,,0,0,0,,Okay, fun.
+Dialogue: 0,0:19:39.10,0:19:39.93,Default,,0,0,0,,Uh, uh, uh.
+Dialogue: 0,0:19:40.02,0:19:42.02,Default,,0,0,0,,-[whirring, creaking]\N-[exclaims]
+Dialogue: 0,0:19:42.10,0:19:44.02,Default,,0,0,0,,[whirring, creaking]
+Dialogue: 0,0:19:44.10,0:19:45.35,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:19:45.44,0:19:48.15,Default,,0,0,0,,-[cackles]\N-[Zuma laughs]
+Dialogue: 0,0:19:51.45,0:19:53.04,Default,,0,0,0,,Wait, why are you laughing?
+Dialogue: 0,0:19:53.99,0:19:55.20,Default,,0,0,0,,Love the look.
+Dialogue: 0,0:19:56.16,0:19:58.95,Default,,0,0,0,,[thunder crashes]
+Dialogue: 0,0:19:59.04,0:20:00.83,Default,,0,0,0,,-[whirring]\N-I think I'll have it.
+Dialogue: 0,0:20:02.87,0:20:05.04,Default,,0,0,0,,'Cause I love this for me.
+Dialogue: 0,0:20:07.79,0:20:09.88,Default,,0,0,0,,[faint ringing]
+Dialogue: 0,0:20:12.67,0:20:14.71,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:20:27.69,0:20:29.40,Default,,0,0,0,,Ooh, it's not personal.
+Dialogue: 0,0:20:29.48,0:20:30.81,Default,,0,0,0,,[Zuma] Gotta keep my secret.
+Dialogue: 0,0:20:30.90,0:20:33.19,Default,,0,0,0,,But like, you understand, right?
+Dialogue: 0,0:20:37.82,0:20:39.74,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:20:40.54,0:20:42.46,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:20:43.29,0:20:44.96,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:20:45.04,0:20:46.38,Default,,0,0,0,,Pelpel!
+Dialogue: 0,0:20:46.46,0:20:48.09,Default,,0,0,0,,[screaming continues]
+Dialogue: 0,0:20:48.17,0:20:49.17,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:20:49.25,0:20:52.29,Default,,0,0,0,,Ooh, that's a lot of g-force!
+Dialogue: 0,0:20:52.38,0:20:54.26,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:20:54.34,0:20:55.34,Default,,0,0,0,,[groans]
+Dialogue: 0,0:20:55.43,0:20:57.64,Default,,0,0,0,,-[exclaims, croaks]\N-[groans] Gotcha.
+Dialogue: 0,0:20:57.72,0:20:59.72,Default,,0,0,0,,[Klaus and Veruca yell]
+Dialogue: 0,0:21:05.19,0:21:06.19,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:21:08.06,0:21:10.94,Default,,0,0,0,,[exclaims] Zuma is the Protector!
+Dialogue: 0,0:21:11.02,0:21:13.15,Default,,0,0,0,,Everything they said is true.
+Dialogue: 0,0:21:18.37,0:21:19.96,Default,,0,0,0,,Mm?
+Dialogue: 0,0:21:20.03,0:21:22.03,Default,,0,0,0,,[soft music plays]
+Dialogue: 0,0:21:25.87,0:21:27.08,Default,,0,0,0,,Am I mistaken,
+Dialogue: 0,0:21:27.17,0:21:30.59,Default,,0,0,0,,or does that loud jaguar\Nhave three weapons now?
+Dialogue: 0,0:21:30.67,0:21:32.55,Default,,0,0,0,,Taking her down won't be easy,
+Dialogue: 0,0:21:32.63,0:21:34.88,Default,,0,0,0,,but now that\Nall the weapons are in one place,
+Dialogue: 0,0:21:34.97,0:21:36.85,Default,,0,0,0,,we know what we need to do.
+Dialogue: 0,0:21:36.93,0:21:39.27,Default,,0,0,0,,[atmospheric music plays]
+Dialogue: 0,0:21:50.36,0:21:51.82,Default,,0,0,0,,Maybe you were right.
+Dialogue: 0,0:21:51.90,0:21:54.61,Default,,0,0,0,,We had the drop\Non Klaus and Veruca in the hut.
+Dialogue: 0,0:21:56.40,0:21:59.49,Default,,0,0,0,,They had the weapons. Nothing was certain.
+Dialogue: 0,0:22:00.41,0:22:02.08,Default,,0,0,0,,They don't have them now.
+Dialogue: 0,0:22:02.16,0:22:03.58,Default,,0,0,0,,I'm coming with you.
+Dialogue: 0,0:22:04.49,0:22:06.78,Default,,0,0,0,,A knight needs her squire, right?
+Dialogue: 0,0:22:06.87,0:22:09.50,Default,,0,0,0,,[emotional music plays]
+Dialogue: 0,0:22:09.58,0:22:10.41,Default,,0,0,0,,No.
+Dialogue: 0,0:22:11.42,0:22:12.76,Default,,0,0,0,,They need you.
+Dialogue: 0,0:22:17.92,0:22:18.92,Default,,0,0,0,,I can do this.
+Dialogue: 0,0:22:24.18,0:22:26.18,Default,,0,0,0,,[rousing music plays]
+Dialogue: 0,0:22:42.37,0:22:45.92,Default,,0,0,0,,[rhythmic music plays]
